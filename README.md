@@ -2,7 +2,7 @@
 
 **Sistema para automatizar la prospección B2B por email: secuencias con test A/B, puntuación de leads, control de entregabilidad, simulador de conversión y un motor de envío real en Node.js.**
 
-🔗 **Demo:** `https://TU-USUARIO.github.io/leadflow/`
+🔗 **Demo:** `https://github.com/robertomilla591-netizen/LeadFlow-Automatizaci-n-de-captaci-n-de-clientes-por-email.git`
 
 ![Panel de campaña](docs/panel.png)
 
