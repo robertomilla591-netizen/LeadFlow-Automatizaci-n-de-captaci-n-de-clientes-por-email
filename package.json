@@ -1,0 +1,19 @@
+{
+  "name": "leadflow",
+  "version": "1.0.0",
+  "description": "Automatización de captación de clientes por email: secuencias, A/B testing, lead scoring, entregabilidad y simulador de conversión.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "node --test tests/",
+    "send:dry": "node engine/send.js",
+    "send": "node engine/send.js --send"
+  },
+  "optionalDependencies": {
+    "nodemailer": ">=6.9.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

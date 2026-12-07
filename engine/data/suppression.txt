@@ -1,0 +1,2 @@
+competidor@ejemplo.example
+@dominio-bloqueado.example

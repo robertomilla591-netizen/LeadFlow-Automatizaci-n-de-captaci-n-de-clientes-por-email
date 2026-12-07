@@ -1,0 +1,52 @@
+{
+  "campaign": "Clínicas España — T4",
+  "sender": {
+    "name": "Laura Martín",
+    "email": "laura@kora.example",
+    "company": "Kora"
+  },
+  "unsubscribeText": "Si prefieres no recibir más correos míos, responde «baja» y no volveré a escribirte.",
+  "sending": {
+    "dailyLimit": 40,
+    "windowStart": 9,
+    "windowEnd": 17,
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "timezone": "Europe/Madrid"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "delayDays": 0,
+      "subject": "{{company}}: menos huecos en la agenda",
+      "subjectB": "¿Cuántas citas se pierden al mes en {{company}}?",
+      "body": "Hola {{first_name|}},\n\nEn las clínicas con las que trabajamos en {{city|tu zona}}, entre un 15 y un 20 % de las citas acaban en ausencia o se cancelan a última hora. Casi siempre por lo mismo: el recordatorio llega tarde o no llega.\n\n{{sender_company}} envía recordatorios automáticos por WhatsApp y email, y permite al paciente reprogramar en un clic. La Clínica Dental Arenal redujo sus ausencias un 38 % en tres meses.\n\n¿Te encaja una llamada de 15 minutos la semana que viene para ver si tendría sentido en {{company}}?\n\nUn saludo,\n{{sender_name}}\n\n{{unsubscribe}}"
+    },
+    {
+      "id": "s2",
+      "delayDays": 3,
+      "subject": "Re: {{company}}: menos huecos en la agenda",
+      "subjectB": "",
+      "body": "Hola {{first_name|}},\n\nTe escribo de nuevo por si el anterior se quedó enterrado en la bandeja.\n\nUna idea rápida: si cada ausencia en {{company}} cuesta unos 60 €, recuperar solo dos citas a la semana son más de 6.000 € al año.\n\n¿Te mando un vídeo de 2 minutos con cómo funciona?\n\n{{sender_name}}\n\n{{unsubscribe}}"
+    },
+    {
+      "id": "s3",
+      "delayDays": 4,
+      "subject": "Cómo lo hizo la Clínica Arenal",
+      "subjectB": "",
+      "body": "Hola {{first_name|}},\n\nLa Clínica Arenal tenía un problema parecido al de muchos centros de {{industry|tu sector}}: recepción saturada de llamadas para confirmar citas.\n\nEn seis semanas automatizaron confirmaciones y lista de espera. Hoy recepción dedica esas horas a atender a los pacientes en persona.\n\nSi quieres, te enseño en 15 minutos cómo quedaría con vuestra agenda.\n\n{{sender_name}}\n{{sender_company}}\n\n{{unsubscribe}}"
+    },
+    {
+      "id": "s4",
+      "delayDays": 5,
+      "subject": "¿Cierro el tema?",
+      "subjectB": "",
+      "body": "Hola {{first_name|}},\n\nNo he sabido de ti, así que entiendo que ahora no es prioridad para {{company}}. Es totalmente normal.\n\n¿Te parece bien que te escriba de nuevo dentro de tres meses? Si la respuesta es no, con una palabra me basta.\n\nGracias por tu tiempo,\n{{sender_name}}\n\n{{unsubscribe}}"
+    }
+  ]
+}

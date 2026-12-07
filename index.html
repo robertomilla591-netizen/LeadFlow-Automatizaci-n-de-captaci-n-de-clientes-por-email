@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LeadFlow — Automatización de captación por email</title>
+  <meta name="description" content="Panel de automatización de captación de clientes por email: secuencias, test A/B, puntuación de leads, entregabilidad y simulador de conversión.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23257de0'/%3E%3Cpath d='M8 11l8 6 8-6M8 11h16v11H8z' fill='none' stroke='white' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip" href="#view">Saltar al contenido</a>
+
+  <div class="app">
+    <aside class="side">
+      <div class="side__brand">
+        <span class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 7l8 6 8-6M4 7h16v11H4z"/></svg>
+        </span>
+        <strong>LeadFlow</strong>
+      </div>
+
+      <nav class="side__nav" aria-label="Secciones">
+        <button type="button" data-view="panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-3H4zM14 7h6V4h-6z"/></svg><span>Panel</span></button>
+        <button type="button" data-view="secuencia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="18" cy="6" r="2"/><circle cx="15" cy="18" r="2"/></svg><span>Secuencia</span></button>
+        <button type="button" data-view="leads"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2 .7 3 2.8 3 6"/></svg><span>Leads</span></button>
+        <button type="button" data-view="simulador"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16l-6 7v6l-4 2v-8z"/></svg><span>Simulador</span></button>
+        <button type="button" data-view="envio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span>Envío y cumplimiento</span></button>
+      </nav>
+
+      <div class="side__foot">
+        <p class="side__campaign" id="campaign-name"></p>
+        <p class="badge badge--sim">Datos simulados</p>
+        <button type="button" class="link-btn" id="reset">Restaurar demo</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="top">
+        <div>
+          <p class="top__eyebrow" id="view-eyebrow"></p>
+          <h1 id="view-title"></h1>
+        </div>
+        <div class="top__actions" id="top-actions"></div>
+      </header>
+      <div id="view" class="view" tabindex="-1"></div>
+    </main>
+  </div>
+
+  <div class="drawer" id="drawer" aria-hidden="true" inert>
+    <div class="drawer__scrim" data-close></div>
+    <section class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <div id="drawer-body"></div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <input type="file" id="csv-file" accept=".csv,text/csv" hidden>
+
+  <script src="js/lib.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

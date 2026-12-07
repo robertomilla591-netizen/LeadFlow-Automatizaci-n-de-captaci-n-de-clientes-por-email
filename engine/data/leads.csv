@@ -1,0 +1,10 @@
+nombre,apellido,email,empresa,cargo,sector,ciudad,empleados
+Marta,Ruiz,marta.ruiz@clinicadentalalameda.example,Clínica Dental Alameda,Gerente,Clínica dental,Valencia,18
+Javier,Ortega,javier@esteticalumen.example,Centro de Estética Lumen,Propietario,Centro de estética,Sevilla,9
+Elena,Navarro,elena.navarro@fisiobahia.example,Fisioterapia Bahía,Directora,Fisioterapia,Málaga,24
+Carlos,Molina,cmolina@vetduna.example,Clínica Veterinaria Duna,Responsable de marketing,Clínica veterinaria,Zaragoza,31
+Lucía,Torres,lucia.torres@centromedicoolivo.example,Centro Médico Olivo,Directora médica,Centro médico,Madrid,60
+Pablo,Delgado,pablo@psicologiaaura.example,Gabinete de Psicología Aura,Socio fundador,Psicología,Bilbao,6
+Marta,Ruiz,MARTA.RUIZ@clinicadentalalameda.example,Clínica Dental Alameda,Gerente,Clínica dental,Valencia,18
+Sin,Email,esto-no-es-un-email,Empresa Fantasma,Gerente,Otro,Madrid,3
+Bloqueado,Ejemplo,info@dominio-bloqueado.example,Dominio Bloqueado,CEO,Otro,Madrid,12

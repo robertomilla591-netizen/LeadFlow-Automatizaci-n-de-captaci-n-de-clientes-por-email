@@ -1,0 +1,8 @@
+node_modules/
+engine/.env
+engine/outbox/
+engine/data/state.json
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
